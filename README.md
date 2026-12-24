@@ -13,7 +13,7 @@ Uma equipe concluiu o atendimento em campo. O que falta para a empresa receber p
 
 Levo mais de 18 anos de operações, finanças e projetos para o desenvolvimento de software. Crio soluções a partir da rotina de quem executa o trabalho e uso dados de prazo, custo e produtividade para encontrar a próxima melhoria.
 
-## O que estou construindo
+## O que estou construindo.
 
 ### <img src="./assets/icone-radar.svg" width="22" height="22" align="center" alt=""> Radar · Gestão de serviços em campo
 
