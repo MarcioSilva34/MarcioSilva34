@@ -1,32 +1,42 @@
-# Marcio Silva
-
-**Operações, finanças e tecnologia aplicada à gestão**
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg">
+  <img src="./assets/hero-light.svg" width="100%" alt="Marcio Silva. Inovação, IA e automação para melhorar operações. Ciclo de trabalho: operação, inovação, IA e automação, finanças e melhoria contínua.">
+</picture>
+</p>
 
 [LinkedIn](https://www.linkedin.com/in/marcio-silva-a21938124/) · [Sync One](https://sync1.com.br/)
 
 Uma equipe concluiu o atendimento em campo. O que falta para a empresa receber pelo serviço?
 
-Gosto de começar por perguntas assim. Elas me ajudam a descobrir onde a informação se perde, quem precisa tomar a próxima decisão e o que vale a pena automatizar.
+É com perguntas assim que começo a inovar. A resposta mostra onde a informação se perde, o que pode ser simplificado e onde vale usar automação ou IA.
 
-Há mais de 18 anos trabalho com operações, finanças e projetos. Hoje uso essa experiência para desenvolver soluções de software, explorar aplicações de IA e aproximar os dados da operação das decisões de negócio.
+Levo mais de 18 anos de operações, finanças e projetos para o desenvolvimento de software. Crio soluções a partir da rotina de quem executa o trabalho e uso dados de prazo, custo e produtividade para encontrar a próxima melhoria.
 
 ## O que estou construindo
 
-### Radar · Gestão de serviços em campo
+### <img src="./assets/icone-radar.svg" width="22" height="22" align="center" alt=""> Radar · Gestão de serviços em campo
 
 Na [Sync One](https://sync1.com.br/), trabalho no Radar, uma plataforma para acompanhar atendimentos técnicos do pedido ao pagamento. O desafio é manter a equipe de campo, a gestão e o financeiro trabalhando com as mesmas informações ao longo de cada atendimento.
 
 Uma pergunta que orienta o produto é **quais serviços já foram executados e ainda dependem de alguma ação para faturar?**
 
-### AI Command Center · Projeto pessoal em desenvolvimento
+### <img src="./assets/icone-central.svg" width="22" height="22" align="center" alt=""> AI Command Center · Projeto pessoal em desenvolvimento
 
 Uso ChatGPT, Claude e Gemini em diferentes etapas dos meus projetos. Quando retomo um deles, quero encontrar a última decisão sem precisar reler conversas em três ferramentas.
 
 Estou construindo uma aplicação para organizar projetos, links de conversas e versões de conteúdo. Já validei a autenticação e o isolamento dos dados entre contas com as políticas de acesso do Supabase.
 
-**Tecnologias do projeto** · TypeScript, React, TanStack Start, Supabase e PostgreSQL.
+![TypeScript](https://img.shields.io/badge/TypeScript-1B4D42?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-1B4D42?style=flat-square&logo=react&logoColor=white) ![TanStack Start](https://img.shields.io/badge/TanStack_Start-1B4D42?style=flat-square&logo=tanstack&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1B4D42?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1B4D42?style=flat-square&logo=postgresql&logoColor=white)
 
 ## Experiência que orienta meus projetos
+
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/numeros-dark.svg">
+  <img src="./assets/numeros-light.svg" width="100%" alt="18+ anos em operações, finanças e projetos; 1.283 projetos na Alarmtek; 50+ projetos na Shopee; R$ 1,9 bilhão por ano no Santander.">
+</picture>
+</p>
 
 | Empresa | O que fiz |
 | --- | --- |
@@ -36,8 +46,10 @@ Estou construindo uma aplicação para organizar projetos, links de conversas e 
 
 ## Como trabalho
 
-- **Processos** — Antes de automatizar uma rotina, mapeio as etapas, os responsáveis e as exceções com quem executa o trabalho.
-- **Dados** — Uso Python, pandas e Power BI para investigar desvios de prazo, custo e produtividade.
-- **IA aplicada** — Uso modelos de linguagem para padronizar solicitações e preparar relatórios. A revisão e a decisão ficam com as pessoas responsáveis pela operação.
+<img src="./assets/icone-processos.svg" width="22" height="22" align="center" alt=""> **Processos:** Antes de automatizar uma rotina, mapeio as etapas, os responsáveis e as exceções com quem executa o trabalho.
+
+<img src="./assets/icone-dados.svg" width="22" height="22" align="center" alt=""> **Dados:** Uso Python, pandas e Power BI para investigar desvios de prazo, custo e produtividade.
+
+<img src="./assets/icone-ia.svg" width="22" height="22" align="center" alt=""> **IA aplicada:** Uso modelos de linguagem para padronizar solicitações e preparar relatórios. A revisão e a decisão ficam com as pessoas responsáveis pela operação.
 
 Se você trabalha com serviços em campo, automação ou IA aplicada à gestão, [vamos trocar experiências no LinkedIn](https://www.linkedin.com/in/marcio-silva-a21938124/).
