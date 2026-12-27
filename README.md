@@ -15,7 +15,7 @@ Hoje, conecto experiência em gestão, inteligência artificial, automação e d
 
 Acredito que a verdadeira inovação começa pela compreensão do problema, passa pela inteligência dos dados e se concretiza na geração de valor para pessoas e empresas.
 
-## O que estou construindo.
+## O que estou construindo
 
 ### <img src="./assets/icone-radar.svg" width="22" height="22" align="center" alt=""> Radar · Gestão de serviços em campo
 
@@ -23,15 +23,16 @@ Na [Sync One](https://sync1.com.br/), trabalho no Radar, uma plataforma para aco
 
 Uma pergunta que orienta o produto é **quais serviços já foram executados e ainda dependem de alguma ação para faturar?**
 
-### <img src="./assets/icone-central.svg" width="22" height="22" align="center" alt=""> AI Command Center · Projeto pessoal em desenvolvimento
+### <img src="./assets/icone-central.svg" width="22" height="22" align="center" alt=""> AI Command Center · Gestão de projetos com IA
 
-Uso ChatGPT, Claude e Gemini em diferentes etapas dos meus projetos. Quando retomo um deles, quero encontrar a última decisão sem precisar reler conversas em três ferramentas.
+Uso ChatGPT, Claude e Gemini em etapas diferentes de um mesmo projeto. Criei uma central para retomar o trabalho sabendo quais prazos venceram e qual é a próxima ação.
 
-Estou construindo uma aplicação para organizar projetos, links de conversas e versões de conteúdo. Já validei a autenticação e o isolamento dos dados entre contas com as políticas de acesso do Supabase.
+Na demonstração, você pode restaurar um projeto arquivado e acompanhar o efeito nos indicadores. O estudo de caso mostra como defini as regras do painel, separei os dados por usuário e automatizei os testes com GitHub Actions.
 
-**Tecnologias utilizadas**
+**[Experimentar o painel](https://marciosilva34.github.io/ai-command-center-showcase/)** · [Ver arquitetura e estudo de caso](https://github.com/MarcioSilva34/ai-command-center-showcase)
 
-`TypeScript` `React` `TanStack Start` `Supabase` `PostgreSQL`
+`TypeScript` `React` `TanStack Start` `Supabase` `PostgreSQL` `Docker`
+
 ## Experiência que orienta meus projetos
 
 <p>
