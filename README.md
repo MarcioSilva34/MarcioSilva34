@@ -29,8 +29,9 @@ Uso ChatGPT, Claude e Gemini em diferentes etapas dos meus projetos. Quando reto
 
 Estou construindo uma aplicação para organizar projetos, links de conversas e versões de conteúdo. Já validei a autenticação e o isolamento dos dados entre contas com as políticas de acesso do Supabase.
 
-![TypeScript](https://img.shields.io/badge/TypeScript-1B4D42?style=flat-square&logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-1B4D42?style=flat-square&logo=react&logoColor=white) ![TanStack Start](https://img.shields.io/badge/TanStack_Start-1B4D42?style=flat-square&logo=tanstack&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-1B4D42?style=flat-square&logo=supabase&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1B4D42?style=flat-square&logo=postgresql&logoColor=white)
+**Tecnologias utilizadas**
 
+`TypeScript` `React` `TanStack Start` `Supabase` `PostgreSQL`
 ## Experiência que orienta meus projetos
 
 <p>
