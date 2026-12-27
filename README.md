@@ -7,11 +7,13 @@
 
 [LinkedIn](https://www.linkedin.com/in/marcio-silva-a21938124/) · [Sync One](https://sync1.com.br/)
 
-Uma equipe concluiu o atendimento em campo. O que falta para a empresa receber pelo serviço?
+Minha trajetória profissional reúne mais de 18 anos de experiência em operações, estratégia, finanças e gestão de projetos.
 
-É com perguntas assim que começo a inovar. A resposta mostra onde a informação se perde, o que pode ser simplificado e onde vale usar automação ou IA.
+Foi essa vivência que me levou a enxergar a tecnologia sob uma perspectiva diferente: não como um fim, mas como um instrumento de transformação dos negócios.
 
-Levo mais de 18 anos de operações, finanças e projetos para o desenvolvimento de software. Crio soluções a partir da rotina de quem executa o trabalho e uso dados de prazo, custo e produtividade para encontrar a próxima melhoria.
+Hoje, conecto experiência em gestão, inteligência artificial, automação e desenvolvimento de software para transformar desafios reais em soluções práticas, eficientes e escaláveis.
+
+Acredito que a verdadeira inovação começa pela compreensão do problema, passa pela inteligência dos dados e se concretiza na geração de valor para pessoas e empresas.
 
 ## O que estou construindo.
 
